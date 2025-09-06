@@ -1,0 +1,22 @@
+.env
+node_modules
+
+# Compiled object file
+*.o
+*.a
+*.os
+
+#Folders
+_obj
+_test
+vendor/
+
+# Compiler binary file
+*.exe
+*.out
+
+# Go specific file
+/bin/
+
+#output of go coverage tools
+*.out
