@@ -11,6 +11,9 @@ _obj
 _test
 vendor/
 
+#logs
+*.log
+
 # Compiler binary file
 *.exe
 *.out
